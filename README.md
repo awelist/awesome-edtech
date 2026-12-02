@@ -59,6 +59,7 @@ Platforms providing courses, tutorials, and structured learning experiences.
 
 Tools that support communication, collaboration, and engagement in learning environments.
 
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) — Browser-based physics bridge-building simulation with timber, rope, iron, and steel, real-time stress colours, slow-motion break replays, 60 levels, and a sandbox editor.
 - [ClassDojo](https://www.classdojo.com/) — Classroom communication and engagement platform.
 - [Microsoft Teams for Education](https://www.microsoft.com/en-us/education/products/teams) — Collaboration platform for students and educators.
 - [Padlet](https://padlet.com/) — Collaborative workspace for sharing ideas and content.
