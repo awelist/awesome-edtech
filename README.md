@@ -42,6 +42,7 @@ Tools for creating educational content, courses, and learning materials.
 Platforms for managing courses, learners, and educational content delivery.
 
 - [Canvas LMS](https://www.instructure.com/canvas) — Cloud-based learning management system for education institutions.
+- [Deckdraw for Google Slides](https://addons.greatwork.company/slides-classroom-tools) - Deckdraw shuffles every slide in Google Slides and adds a name picker, random groups, timer and flashcards.
 - [Google Classroom](https://classroom.google.com/) — Platform for managing classroom workflows and assignments.
 - [Moodle](https://moodle.org/) — Open-source learning management system used globally.
 - [TalentLMS](https://www.talentlms.com/) — LMS platform for corporate and educational training.
