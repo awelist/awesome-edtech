@@ -59,6 +59,7 @@ Platforms providing courses, tutorials, and structured learning experiences.
 
 Tools that support communication, collaboration, and engagement in learning environments.
 
+- [Bookpane for Google Forms](https://addons.greatwork.company/forms-appointments) - Appointment booking for Google Forms: times from your open hours, bookings on your Google Calendar with the person invited.
 - [ClassDojo](https://www.classdojo.com/) — Classroom communication and engagement platform.
 - [Microsoft Teams for Education](https://www.microsoft.com/en-us/education/products/teams) — Collaboration platform for students and educators.
 - [Padlet](https://padlet.com/) — Collaborative workspace for sharing ideas and content.
