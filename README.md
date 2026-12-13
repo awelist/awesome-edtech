@@ -60,6 +60,7 @@ Platforms providing courses, tutorials, and structured learning experiences.
 Tools that support communication, collaboration, and engagement in learning environments.
 
 - [ClassDojo](https://www.classdojo.com/) — Classroom communication and engagement platform.
+- [Crispwell for Google Docs](https://addons.greatwork.company/docs-writing-style) - A rule-based writing checker for Google Docs that shows exactly which sentences and words make your text hard to read.
 - [Microsoft Teams for Education](https://www.microsoft.com/en-us/education/products/teams) — Collaboration platform for students and educators.
 - [Padlet](https://padlet.com/) — Collaborative workspace for sharing ideas and content.
 - [Slack](https://slack.com/) — Communication platform used for collaboration in educational and training contexts.
