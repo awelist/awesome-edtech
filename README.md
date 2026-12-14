@@ -23,6 +23,7 @@
 
 Tools and platforms for quizzes, exams, and measuring learner performance.
 
+- [AP Five](https://apfive.com) — Free AP practice questions across 11 subjects with instant feedback, no sign-up required.
 - [ExamSoft](https://examsoft.com/) — Assessment platform for secure testing and analytics.
 - [Gradescope](https://www.gradescope.com/) — Assessment and grading platform for assignments and exams.
 - [Kahoot!](https://kahoot.com/) — Game-based learning and assessment platform.
