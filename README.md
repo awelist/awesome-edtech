@@ -53,6 +53,7 @@ Platforms providing courses, tutorials, and structured learning experiences.
 
 - [Coursera](https://www.coursera.org/) — Online courses and certifications from universities and organizations.
 - [edX](https://www.edx.org/) — Online learning platform offering university-level courses.
+- [JLPT Read](https://jlptread.com/) — Graded Japanese reading platform (JLPT N5–N1) with toggleable furigana, narration audio, and free browser study tools.
 - [Khan Academy](https://www.khanacademy.org/) — Free educational platform with lessons across multiple subjects.
 - [Udemy](https://www.udemy.com/) — Marketplace for online courses across various topics.
 
