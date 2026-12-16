@@ -60,6 +60,7 @@ Platforms providing courses, tutorials, and structured learning experiences.
 
 Tools that support communication, collaboration, and engagement in learning environments.
 
+- [BattleLingo](https://battlelingo.com/) — Game-based language learning platform where students compete in real-time 1:1, 2:2, and 3:3 Korean or English battles built on typing, listening, and grammar mini-games.
 - [ClassDojo](https://www.classdojo.com/) — Classroom communication and engagement platform.
 - [Microsoft Teams for Education](https://www.microsoft.com/en-us/education/products/teams) — Collaboration platform for students and educators.
 - [Padlet](https://padlet.com/) — Collaborative workspace for sharing ideas and content.
