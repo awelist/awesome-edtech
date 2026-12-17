@@ -27,6 +27,7 @@ Tools and platforms for quizzes, exams, and measuring learner performance.
 - [Gradescope](https://www.gradescope.com/) — Assessment and grading platform for assignments and exams.
 - [Kahoot!](https://kahoot.com/) — Game-based learning and assessment platform.
 - [Quizizz](https://quizizz.com/) — Interactive quizzes and assessment platform for classrooms.
+- [SeriesExam](https://seriesexam.com/) — Free FINRA SIE & Series 7/63/65/66 practice exam simulator (650 free questions) and interactive 2026 T+1 financial study tools.
 
 ## Content Creation & Authoring
 
