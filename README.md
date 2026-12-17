@@ -37,6 +37,7 @@ Tools for creating educational content, courses, and learning materials.
 - [eXeLearning](https://exelearning.net/) — Open-source authoring tool for creating interactive educational content.
 - [H5P](https://h5p.org/) — Open-source framework for creating interactive learning content.
 - [iSpring Suite](https://www.ispringsolutions.com/ispring-suite) — Authoring toolkit for creating e-learning courses.
+- [Worksheets101](https://worksheets101.com/worksheet-generator) — Free, ad-free browser-based worksheet generators (K-5 Math, Name Tracing Class List Mode, Word Scramble, Bingo, and Flashcards) that process student data locally with zero login.
 
 ## Learning Management Systems (LMS)
 
