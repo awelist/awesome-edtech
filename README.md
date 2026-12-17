@@ -34,6 +34,7 @@ Tools for creating educational content, courses, and learning materials.
 
 - [Articulate 360](https://articulate.com/360) — E-learning authoring tools for interactive courses.
 - [Canva](https://www.canva.com/) — Design platform widely used for educational content creation.
+- [DrawMini](https://drawmini.com/) - Free browser drawing editor with the Windows 11 Paint layout for classrooms without Windows, no student accounts and no AI.
 - [eXeLearning](https://exelearning.net/) — Open-source authoring tool for creating interactive educational content.
 - [H5P](https://h5p.org/) — Open-source framework for creating interactive learning content.
 - [iSpring Suite](https://www.ispringsolutions.com/ispring-suite) — Authoring toolkit for creating e-learning courses.
