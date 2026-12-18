@@ -43,6 +43,7 @@ Tools for creating educational content, courses, and learning materials.
 Platforms for managing courses, learners, and educational content delivery.
 
 - [Canvas LMS](https://www.instructure.com/canvas) — Cloud-based learning management system for education institutions.
+- [EduzOS](https://eduzos.in/) - Self-hosted school management system and LMS (pre-release).
 - [Google Classroom](https://classroom.google.com/) — Platform for managing classroom workflows and assignments.
 - [Moodle](https://moodle.org/) — Open-source learning management system used globally.
 - [TalentLMS](https://www.talentlms.com/) — LMS platform for corporate and educational training.
