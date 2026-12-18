@@ -26,6 +26,7 @@ Tools and platforms for quizzes, exams, and measuring learner performance.
 - [ExamSoft](https://examsoft.com/) — Assessment platform for secure testing and analytics.
 - [Gradescope](https://www.gradescope.com/) — Assessment and grading platform for assignments and exams.
 - [Kahoot!](https://kahoot.com/) — Game-based learning and assessment platform.
+- [Notenrechner](https://notenrechner.app/) — Free online grade calculators for the Swiss and German school systems.
 - [Quizizz](https://quizizz.com/) — Interactive quizzes and assessment platform for classrooms.
 
 ## Content Creation & Authoring
