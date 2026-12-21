@@ -25,6 +25,7 @@ Tools and platforms for quizzes, exams, and measuring learner performance.
 
 - [ExamSoft](https://examsoft.com/) — Assessment platform for secure testing and analytics.
 - [Gradescope](https://www.gradescope.com/) — Assessment and grading platform for assignments and exams.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open-access multilingual health assessment suite with 52 evidence-based quizzes across 28 clinical specialties, 60 client-side calculators, and public scoring Methodology Centers.
 - [Kahoot!](https://kahoot.com/) — Game-based learning and assessment platform.
 - [Quizizz](https://quizizz.com/) — Interactive quizzes and assessment platform for classrooms.
 
