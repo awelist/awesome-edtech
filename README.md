@@ -24,6 +24,7 @@
 Tools and platforms for quizzes, exams, and measuring learner performance.
 
 - [ExamSoft](https://examsoft.com/) — Assessment platform for secure testing and analytics.
+- [GradeCalculator.top](https://gradecalculator.top/) — Free browser-based suite of 26 grade, EZ Grader, curve, and university GPA calculators for students and educators.
 - [Gradescope](https://www.gradescope.com/) — Assessment and grading platform for assignments and exams.
 - [Kahoot!](https://kahoot.com/) — Game-based learning and assessment platform.
 - [Quizizz](https://quizizz.com/) — Interactive quizzes and assessment platform for classrooms.
