@@ -60,6 +60,7 @@ Platforms providing courses, tutorials, and structured learning experiences.
 
 Tools that support communication, collaboration, and engagement in learning environments.
 
+- [Bingo Print Kit](https://www.bingoprintkit.com/) — Generates printable bingo cards from classroom vocabulary or pictures, with a caller checklist for word games.
 - [ClassDojo](https://www.classdojo.com/) — Classroom communication and engagement platform.
 - [Microsoft Teams for Education](https://www.microsoft.com/en-us/education/products/teams) — Collaboration platform for students and educators.
 - [Padlet](https://padlet.com/) — Collaborative workspace for sharing ideas and content.
