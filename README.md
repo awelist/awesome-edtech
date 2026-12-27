@@ -54,6 +54,7 @@ Platforms providing courses, tutorials, and structured learning experiences.
 - [Coursera](https://www.coursera.org/) — Online courses and certifications from universities and organizations.
 - [edX](https://www.edx.org/) — Online learning platform offering university-level courses.
 - [Khan Academy](https://www.khanacademy.org/) — Free educational platform with lessons across multiple subjects.
+- [Scivra](https://scivra.com) — 122 interactive 3D science labs (physics, chemistry, biology) for high-school students in the browser, 11 languages; 3 labs free without login, freemium ($7.99/mo).
 - [Udemy](https://www.udemy.com/) — Marketplace for online courses across various topics.
 
 ## Student Engagement & Collaboration
