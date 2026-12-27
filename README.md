@@ -26,6 +26,7 @@ Tools and platforms for quizzes, exams, and measuring learner performance.
 - [ExamSoft](https://examsoft.com/) — Assessment platform for secure testing and analytics.
 - [Gradescope](https://www.gradescope.com/) — Assessment and grading platform for assignments and exams.
 - [Kahoot!](https://kahoot.com/) — Game-based learning and assessment platform.
+- [ModernBlog](https://xjtlumedia.github.io/Modernblog/) — Browser-based quizzes from selected reading passages with links back to the source.
 - [Quizizz](https://quizizz.com/) — Interactive quizzes and assessment platform for classrooms.
 
 ## Content Creation & Authoring
