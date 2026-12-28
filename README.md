@@ -38,6 +38,7 @@ Tools for creating educational content, courses, and learning materials.
 - [eXeLearning](https://exelearning.net/) — Open-source authoring tool for creating interactive educational content.
 - [H5P](https://h5p.org/) — Open-source framework for creating interactive learning content.
 - [iSpring Suite](https://www.ispringsolutions.com/ispring-suite) — Authoring toolkit for creating e-learning courses.
+- [YapCam](https://yapcam.cc/education) - Free browser voice-following teleprompter that turns PowerPoint and Google Slides speaker notes into a floating webcam prompt for online courses and faculty lectures.
 
 ## Learning Management Systems (LMS)
 
